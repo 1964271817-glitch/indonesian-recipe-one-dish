@@ -25,6 +25,11 @@ for (const need of ["Nasi Goreng", "kecap manis", "Ingredients", "1."]) {
     throw new Error(`Entry is missing required part: ${need}`);
   }
 }
+// A recipe needs real steps, not just a dish name: require 3+ numbered steps.
+const steps = ENTRY.match(/^[1-9]\. /gm) ?? [];
+if (steps.length < 3) {
+  throw new Error(`Entry must have at least 3 numbered steps, got ${steps.length}`);
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
