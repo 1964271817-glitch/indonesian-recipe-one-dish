@@ -12,7 +12,9 @@ const ENTRY =
   "4. Add chicken; cook until done.\n" +
   "5. Add rice; break up clumps and toss 2 minutes.\n" +
   "6. Stir in kecap manis, soy sauce and tamarind; fry 2 more minutes until the rice turns dark and smells smoky.\n" +
-  "7. Serve topped with the egg, spring onions, cucumber and tomato, with prawn crackers on the side.";
+  "7. Serve topped with the egg, spring onions, cucumber and tomato, with prawn crackers on the side.\n" +
+  "\n" +
+  "Done right, every grain stays separate and glossy with kecap, with a whisper of wok smoke in each bite.";
 
 if (ENTRY.length < 1 || ENTRY.length > 1000) {
   throw new Error(`Entry must be 1-1000 chars, got ${ENTRY.length}`);
